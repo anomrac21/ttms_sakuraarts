@@ -1,5 +1,7 @@
 ---
 title: Poke Bowls
-weight: 5
-icon: https://ct.ttmenus.com/icons/food/icon-salads.webp
+weight: 6
+icon: images/poke-bowls.webp
+images:
+    primary: images/poke-bowls.webp
 ---

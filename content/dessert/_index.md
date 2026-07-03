@@ -1,5 +1,7 @@
 ---
 title: Dessert
-weight: 7
-icon: https://ct.ttmenus.com/icons/food/icon-dessert.webp
+weight: 8
+icon: images/dessert.webp
+images:
+    primary: images/dessert.webp
 ---

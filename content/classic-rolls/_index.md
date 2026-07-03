@@ -1,5 +1,7 @@
 ---
 title: Classic Rolls
-weight: 2
-icon: https://ct.ttmenus.com/icons/white/icon-sushi.webp
+weight: 3
+icon: images/classic-rolls.webp
+images:
+    primary: images/classic-rolls.webp
 ---

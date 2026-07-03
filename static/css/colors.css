@@ -13,6 +13,7 @@
   --hero-bg-image-fg-color: #fff59d;
   --hero-bg-color: #ffffff;
   --hero-text-color: #000000;
+  --contact-info-bg: #c8102e;
 
 /* Main — warm yellow menu body, black copy (print menu list column) */
   --main-bg: #c81010;
@@ -32,4 +33,9 @@
   --selected-button-color2: #ffb300;
   --selected-button-color3: #c8102e;
   --selected-text-color1: #000000;
+
+  /* Footer & modals */
+  --footer-bg-color: #c8102e;
+  --footer-text-color: #ffffff;
+  --modal-bg-container-color: #00000055;
 }

@@ -1,5 +1,7 @@
 ---
 title: 20 Piece Sushi Platters
-weight: 4
-icon: https://ct.ttmenus.com/icons/food/icon-platter.webp
+weight: 5
+icon: images/20-piece-sushi-platters.webp
+images:
+    primary: images/20-piece-sushi-platters.webp
 ---

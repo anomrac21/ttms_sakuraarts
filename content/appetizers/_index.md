@@ -1,5 +1,7 @@
 ---
 title: Appetizers
-weight: 3
-icon: https://ct.ttmenus.com/icons/food/icon-wontons.webp
+weight: 4
+icon: images/appetizers.webp
+images:
+    primary: images/appetizers.webp
 ---

@@ -12,6 +12,7 @@ languageCode = 'en-tt'
 
 title = 'Sakura Arts'
 baseURL = 'https://sakuraarts.ttmenus.com/'
+enableRobotsTXT = true
 
 [markup]
 
@@ -37,6 +38,8 @@ baseURL = 'https://sakuraarts.ttmenus.com/'
   page = ["HTML", "JSON"]
 
 [params]
+  tier = "tier1"
+  description = "Sakura Arts — sushi, poke bowls, and Japanese-inspired dishes. View our menu and order online."
   authServiceUrl = "https://auth.ttmenus.com"
   adsServiceUrl = "https://ads.ttmenus.com"
   notifyServiceUrl = "https://notify.ttmenus.com"
@@ -56,6 +59,19 @@ baseURL = 'https://sakuraarts.ttmenus.com/'
     serviceUrl = "https://cms.ttmenus.com"
     clientId = "ttms_sakuraarts"
 
+# Dashboard update-ui still reads site.Params.content.*
+[params.content]
+    enabled = true
+    apiUrl = "https://cms.ttmenus.com/api"
+    clientId = "ttms_sakuraarts"
+
+# Thumbor — on-demand resized images for dashboard previews
+[params.thumbor]
+    enabled = true
+    url = "https://thumbor.ttmenus.com"
+    sourceBaseUrl = "https://sakuraarts.ttmenus.com"
+    menuImagesUseThumbor = true
+
 # Menu Image Service - user-submitted images with admin approval
 [params.menuImageService]
     enabled = true
@@ -67,11 +83,28 @@ baseURL = 'https://sakuraarts.ttmenus.com/'
     apiUrl = "https://notify.ttmenus.com/api/v1"
     websocketUrl = "wss://notify.ttmenus.com/api/v1/ws/connect"
     serviceUrl = "https://notify.ttmenus.com"
+  clientDomain = "sakuraarts.ttmenus.com"
 
 [params.features]
     payments = false
     delivery = false
     notifications = true
+    analytics_access = true
+    featured = true
+    exclusive_ads = false
+    no_competitor_ads = false
+    unmetered_traffic = false
+
+# POS: enabled + provider drive runtime (head.html) and hub Account (index.json features.pos / pos_provider)
+[params.posintegration]
+    enabled = false
+    provider = ""
+    api_url = ""
+    access_token = ""
+    store_id = ""
+    sync_menu = false
+    auto_process_orders = false
+    fallback_to_whatsapp = true
 
 [params.orderingsystem]
     enabled = true
@@ -83,17 +116,28 @@ baseURL = 'https://sakuraarts.ttmenus.com/'
     whatsapp = 18682401599
     phone = 18682401599
 
+[params.orderingmenu]
+    sidesname = "Sides"
+
+# Payment Service — menu checkout (enable when client is onboarded to pay subdomain)
+[params.paymentService]
+    enabled = false
+    apiUrl = "https://pay.sakuraarts.ttmenus.com"
+    clientId = "ttms_sakuraarts"
+    currency = "TTD"
+    provider = "wipay"
+
 [params.services]
     analyticsid = 10
     notifications = true
 
 [params.social]
-    youtube = ""
-    email = "sakura.arts.sushi@gmail.com"
-    phone = 2401599
     facebook = "https://www.facebook.com/sakuraartsmarketplace"
     instagram = "https://www.instagram.com/sakuraartsmarketplace/"
     tiktok = "https://www.tiktok.com/@sakuraartsmarketplace"
+    youtube = ""
+    email = "sakura.arts.sushi@gmail.com"
+    phone = 18682401599
 
 [privacy]
 
