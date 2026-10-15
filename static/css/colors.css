@@ -1,13 +1,13 @@
 :root {
     /*HEADER*/
-    --header-color: #000000;
-    --header-bg-color: #c8102e00;
-    --header-text-color: #ffffff;
-    --header-icon-color: #ffffff;
+    --header-color: #ffffff;
+    --header-bg-color: #ffffff;
+    --header-text-color: #000000;
+    --header-icon-color: #000000;
     --header-text-shadow-color: #00000059;
-    --header-bordercolor-1: #c8101075;
-    --header-bordercolor-2: #e85d6f;
-    --header-border-color: #c8101075;
+    --header-bordercolor-1: #c81010;
+    --header-bordercolor-2: #c81010;
+    --header-border-color: #c81010;
     --header-bg-image: none;
 
     /*HERO*/
@@ -40,18 +40,18 @@
     --favorite-color: #ffc400;
     --selected-button-color1: #ffc400;
     --selected-button-color2: #ffb300;
-    --selected-button-color3: #c8102e;
-    --selected-button-color4: #c8102e;
+    --selected-button-color3: #c81010;
+    --selected-button-color4: #c81010;
     --selected-text-color1: #000000;
     --selected-text-color2: #000000;
     --selected-text-color3: #ffffff;
-    --select-color: #c8102e;
+    --select-color: #c81010;
     --accent-color: #ffc400;
     --accent-text-color: #ffffff;
     --accent-glow-color: #fff59d;
 
     /*FOOTER*/
-    --footer-bg-color: #c8102e;
+    --footer-bg-color: #c81010;
     --footer-text-color: #ffffff;
     --footer-icon-color: #ffffff;
     --modal-bg-container-color: #00000055;
