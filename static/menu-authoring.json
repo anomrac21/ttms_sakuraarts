@@ -1,0 +1,421 @@
+{
+  "multi_location_menus": true,
+  "shared": [
+    {
+      "section": "20-piece-sushi-platters",
+      "file": "crab-combo",
+      "authoring": "shared",
+      "content_path": "content/_shared/20-piece-sushi-platters/crab-combo.md"
+    },
+    {
+      "section": "20-piece-sushi-platters",
+      "file": "godzilla-combo",
+      "authoring": "shared",
+      "content_path": "content/_shared/20-piece-sushi-platters/godzilla-combo.md"
+    },
+    {
+      "section": "20-piece-sushi-platters",
+      "file": "premium-combo",
+      "authoring": "shared",
+      "content_path": "content/_shared/20-piece-sushi-platters/premium-combo.md"
+    },
+    {
+      "section": "20-piece-sushi-platters",
+      "file": "super-combo",
+      "authoring": "shared",
+      "content_path": "content/_shared/20-piece-sushi-platters/super-combo.md"
+    },
+    {
+      "section": "20-piece-sushi-platters",
+      "file": "tiger-combo",
+      "authoring": "shared",
+      "content_path": "content/_shared/20-piece-sushi-platters/tiger-combo.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "bbq-wings",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/bbq-wings.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "chicken-bombs",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/chicken-bombs.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "chicken-dumplings",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/chicken-dumplings.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "edamame",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/edamame.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "honey-bbq-wings",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/honey-bbq-wings.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "japanese-karaage-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/japanese-karaage-chicken.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "jerk-wings",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/jerk-wings.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "seaweed-salad",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/seaweed-salad.md"
+    },
+    {
+      "section": "appetizers",
+      "file": "spring-rolls",
+      "authoring": "shared",
+      "content_path": "content/_shared/appetizers/spring-rolls.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "california",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/california.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "double-tuna-maki",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/double-tuna-maki.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "firecracker",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/firecracker.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "garlic-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/garlic-shrimp.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "grilled-salmon",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/grilled-salmon.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "kamikaze-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/kamikaze-chicken.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "kamikaze-tuna",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/kamikaze-tuna.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "philadelphia",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/philadelphia.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "red-wine",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/red-wine.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "sakura",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/sakura.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "shogun",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/shogun.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "smokey-salmon",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/smokey-salmon.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "spicy-crab",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/spicy-crab.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "spicy-tuna",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/spicy-tuna.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "supreme-california",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/supreme-california.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "tempura-crab",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/tempura-crab.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "tempura-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/tempura-shrimp.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "tempura-spicy-tuna",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/tempura-spicy-tuna.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "veggie",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/veggie.md"
+    },
+    {
+      "section": "classic-rolls",
+      "file": "volcano",
+      "authoring": "shared",
+      "content_path": "content/_shared/classic-rolls/volcano.md"
+    },
+    {
+      "section": "dessert",
+      "file": "brownies",
+      "authoring": "shared",
+      "content_path": "content/_shared/dessert/brownies.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-linguine-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-linguine-chicken.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-linguine-meatball",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-linguine-meatball.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-linguine-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-linguine-shrimp.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-penne-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-penne-chicken.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-penne-meatball",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-penne-meatball.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-penne-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-penne-shrimp.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-spaghetti-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-spaghetti-chicken.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-spaghetti-meatball",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-spaghetti-meatball.md"
+    },
+    {
+      "section": "pasta",
+      "file": "alfredo-spaghetti-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/alfredo-spaghetti-shrimp.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-linguine-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-linguine-chicken.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-linguine-meatball",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-linguine-meatball.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-linguine-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-linguine-shrimp.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-penne-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-penne-chicken.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-penne-meatball",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-penne-meatball.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-penne-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-penne-shrimp.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-spaghetti-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-spaghetti-chicken.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-spaghetti-meatball",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-spaghetti-meatball.md"
+    },
+    {
+      "section": "pasta",
+      "file": "marinara-spaghetti-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/pasta/marinara-spaghetti-shrimp.md"
+    },
+    {
+      "section": "poke-bowls",
+      "file": "crab",
+      "authoring": "shared",
+      "content_path": "content/_shared/poke-bowls/crab.md"
+    },
+    {
+      "section": "poke-bowls",
+      "file": "fried-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/poke-bowls/fried-chicken.md"
+    },
+    {
+      "section": "poke-bowls",
+      "file": "sriracha-shrimp",
+      "authoring": "shared",
+      "content_path": "content/_shared/poke-bowls/sriracha-shrimp.md"
+    },
+    {
+      "section": "poke-bowls",
+      "file": "tempura-tuna",
+      "authoring": "shared",
+      "content_path": "content/_shared/poke-bowls/tempura-tuna.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "alaska",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/alaska.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "black-widow",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/black-widow.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "cajun-butty",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/cajun-butty.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "crazy-chicken",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/crazy-chicken.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "flamingo-roll",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/flamingo-roll.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "godzilla",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/godzilla.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "king-california",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/king-california.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "rainbow-roll",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/rainbow-roll.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "red-dragon",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/red-dragon.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "salmon-yuzu",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/salmon-yuzu.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "smoke-bomb",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/smoke-bomb.md"
+    },
+    {
+      "section": "premium-rolls",
+      "file": "spider-dragon",
+      "authoring": "shared",
+      "content_path": "content/_shared/premium-rolls/spider-dragon.md"
+    }
+  ],
+  "location": [],
+  "generated_at": "2026-10-15T17:00:44.237346+00:00"
+}

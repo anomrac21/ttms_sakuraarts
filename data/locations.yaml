@@ -1,5 +1,6 @@
 locations:
-  - address: "2 Taylor Street, Woodbrook"
+  - slug: port-of-spain
+    address: "2 Taylor Street, Woodbrook"
     city: "Port of Spain"
     island: "Trinidad"
     latlon: [10.664327286932412, -61.529414923082655]
@@ -39,7 +40,8 @@ locations:
           time: "11:00"
         - type: "Close"
           time: "22:00"
-  - address: "Branch Off Hub, 3 Store Bay Branch Road, Bon Accord"
+  - slug: bon-accord
+    address: "Branch Off Hub, 3 Store Bay Branch Road, Bon Accord"
     city: "Bon Accord"
     island: "Tobago"
     latlon: [11.157705211425823, -60.82824292484688]
@@ -82,7 +84,8 @@ locations:
           time: "11:00"
         - type: "Close"
           time: "22:00"
-  - address: "45a Naparima Mayaro Road, Cocoyea, San Fernando"
+  - slug: san-fernando
+    address: "45a Naparima Mayaro Road, Cocoyea, San Fernando"
     city: "San Fernando"
     island: "Trinidad"
     latlon: [10.280739452959832, -61.44299861662061]

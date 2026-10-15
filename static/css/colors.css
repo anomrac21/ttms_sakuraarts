@@ -1,41 +1,58 @@
 :root {
-  /* Header — deep vibrant red panel, white text (matches print “MENU” label) */
-  --header-color: #000000;
-  --header-bg-color: #c8102e00;
-  --header-icon-color: #ffffff;
-  --header-text-color: #ffffff;
-  --header-text-shadow-color: #00000059;
-  --header-bordercolor-1: #c8101075;
-  --header-bordercolor-2: #e85d6f;
-  --header-bg-image: none;
+    /*HEADER*/
+    --header-color: #000000;
+    --header-bg-color: #c8102e00;
+    --header-text-color: #ffffff;
+    --header-icon-color: #ffffff;
+    --header-text-shadow-color: #00000059;
+    --header-bordercolor-1: #c8101075;
+    --header-bordercolor-2: #e85d6f;
+    --header-border-color: #c8101075;
+    --header-bg-image: none;
 
-/* Hero — same red family as header */
-  --hero-bg-image-fg-color: #fff59d;
-  --hero-bg-color: #ffffff;
-  --hero-text-color: #000000;
-  --contact-info-bg: #c8102e;
+    /*HERO*/
+    --hero-bg-color: #ffffff;
+    --hero-bg-color-1: #ffffff;
+    --hero-bg-color-2: #ffffff;
+    --hero-bg-image-fg-color: #fff59d;
+    --hero-text-color: #000000;
+    --hero-features-icon-color: #ffffff;
+    --hero-features-icon-bg-color: #c8102e;
+    --hero-border-color: #c8101075;
+    --contact-info-bg: #c8102e;
 
-/* Main — warm yellow menu body, black copy (print menu list column) */
-  --main-bg: #c81010;
-  --main-bg-color: #ffffff;
-  --main-text-color: #000000;
+    /*MAIN*/
+    --main-bg: #c81010;
+    --main-bg-color: #c81010;
+    --main-text-color: #ffffff;
 
-/* Menu — light yellow → golden yellow (subtle depth like seigaiha / wave tone) */
-  --menu-bg-color-1: #ffffff;
-  --menu-bg-color-2: #ffffff;
-  --menu-text-color: #000000;
+    /*MENU*/
+    --menu-bg-color-1: #ffffff;
+    --menu-bg-color-2: #ffffff;
+    --menu-text-color: #000000;
 
-/* Buttons — dark controls on yellow; selected state = vibrant yellow + black text */
-  --button-color1: #212121;
-  --button-color2: #000000;
-  --button-text-color1: #ffffff;
-  --selected-button-color1: #ffc400;
-  --selected-button-color2: #ffb300;
-  --selected-button-color3: #c8102e;
-  --selected-text-color1: #000000;
+    /*BUTTONS*/
+    --button-color1: #212121;
+    --button-color2: #000000;
+    --button-text-color1: #ffffff;
+    --button-text-color2: #ffffff;
+    --button-text-color3: #ffffff;
+    --favorite-color: #ffc400;
+    --selected-button-color1: #ffc400;
+    --selected-button-color2: #ffb300;
+    --selected-button-color3: #c8102e;
+    --selected-button-color4: #c8102e;
+    --selected-text-color1: #000000;
+    --selected-text-color2: #000000;
+    --selected-text-color3: #ffffff;
+    --select-color: #c8102e;
+    --accent-color: #ffc400;
+    --accent-text-color: #ffffff;
+    --accent-glow-color: #fff59d;
 
-  /* Footer & modals */
-  --footer-bg-color: #c8102e;
-  --footer-text-color: #ffffff;
-  --modal-bg-container-color: #00000055;
+    /*FOOTER*/
+    --footer-bg-color: #c8102e;
+    --footer-text-color: #ffffff;
+    --footer-icon-color: #ffffff;
+    --modal-bg-container-color: #00000055;
 }
