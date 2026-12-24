@@ -1,58 +1,46 @@
 :root {
-    /*HEADER*/
-    --header-color: #ffffff;
-    --header-bg-color: #ffffff;
-    --header-text-color: #000000;
-    --header-icon-color: #000000;
-    --header-text-shadow-color: #00000059;
-    --header-bordercolor-1: #c81010;
-    --header-bordercolor-2: #c81010;
-    --header-border-color: #c81010;
-    --header-bg-image: none;
+  /* Header */
+  --header-bg-color: #ffffff;
+  --header-text-color: #000000;
+  --header-icon-color: #000000;
+  --header-border-color: #c81010;
 
-    /*HERO*/
-    --hero-bg-color: #ffffff;
-    --hero-bg-color-1: #ffffff;
-    --hero-bg-color-2: #ffffff;
-    --hero-bg-image-fg-color: #fff59d;
-    --hero-text-color: #000000;
-    --hero-features-icon-color: #ffffff;
-    --hero-features-icon-bg-color: #c8102e;
-    --hero-border-color: #c8101075;
-    --contact-info-bg: #c8102e;
+  /* Hero */
+  --hero-bg-color-1: #ffffff;
+  --hero-bg-color-2: #ffffff;
+  --hero-text-color: #000000;
+  --hero-features-icon-color: #ffffff;
+  --hero-features-icon-bg-color: #c8102e;
+  --hero-border-color: #c8101075;
 
-    /*MAIN*/
-    --main-bg: #c81010;
-    --main-bg-color: #c81010;
-    --main-text-color: #ffffff;
+  /* Main */
+  --main-bg: #c81010;
+  --main-text-color: #000000ff;
 
-    /*MENU*/
-    --menu-bg-color-1: #ffffff;
-    --menu-bg-color-2: #ffffff;
-    --menu-text-color: #000000;
+  /* Menu */
+  --menu-bg-color-1: #ffffff;
+  --menu-bg-color-2: #ffffff;
+  --menu-text-color: #000000;
+  --favorite-color: #ffc400;
 
-    /*BUTTONS*/
-    --button-color1: #212121;
-    --button-color2: #000000;
-    --button-text-color1: #ffffff;
-    --button-text-color2: #ffffff;
-    --button-text-color3: #ffffff;
-    --favorite-color: #ffc400;
-    --selected-button-color1: #ffc400;
-    --selected-button-color2: #ffb300;
-    --selected-button-color3: #c81010;
-    --selected-button-color4: #c81010;
-    --selected-text-color1: #000000;
-    --selected-text-color2: #000000;
-    --selected-text-color3: #ffffff;
-    --select-color: #c81010;
-    --accent-color: #ffc400;
-    --accent-text-color: #ffffff;
-    --accent-glow-color: #fff59d;
+  /* Buttons */
+  --button-color1: #212121;
+  --button-color2: #000000;
+  --button-text-color1: #000000ff;
+  --button-text-color2: #ffffff;
+  --selected-button-color1: #ffc400;
+  --selected-button-color2: #ffb300;
+  --selected-button-color3: #c81010;
+  --selected-text-color1: #000000;
+  --selected-text-color3: #ffffff;
+  --select-color: #c81010;
+  --accent-color: #ffc400;
+  --accent-text-color: #ffffff;
+  --accent-glow-color: #fff59d;
 
-    /*FOOTER*/
-    --footer-bg-color: #c81010;
-    --footer-text-color: #ffffff;
-    --footer-icon-color: #ffffff;
-    --modal-bg-container-color: #00000055;
+  /* Footer */
+  --footer-bg-color: #c81010;
+  --footer-text-color: #ffffff;
+  --footer-icon-color: #ffffff;
+  --modal-bg-container-color: #00000055;
 }
